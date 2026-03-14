@@ -1,0 +1,28 @@
+# Database
+database/*.db
+database/*.db-journal
+database/*.db-wal
+database/*.db-shm
+
+# Uploads (keep directory structure)
+uploads/products/*
+!uploads/products/.gitkeep
+uploads/enquiry/*
+!uploads/enquiry/.gitkeep
+uploads/projects/*
+!uploads/projects/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# PHP
+*.log
+error_log
